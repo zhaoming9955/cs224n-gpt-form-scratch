@@ -1,0 +1,26 @@
+# macOS
+__MACOSX/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Model checkpoints (large binary files)
+*.params
+*.pth
+*.pt
+
+# TensorBoard logs
+expt/
+
+# Predictions output
+*.predictions
+*.out
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
